@@ -1,23 +1,25 @@
 [package]
-name = "pacman_alternatives"
+name = "sigmaos-pacman-alternatives"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: pacman-alternatives"
-repository = "https://github.com/AaryanSinghChauhan09/pacman-alternatives"
+description = "update-alternatives model: link groups, priority-based selection, auto/manual mode"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "pacman_alternatives_lib"
+name = "sigmaos_pacman_alternatives_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
 thiserror = "1.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 log = "0.4"
 
 [dev-dependencies]

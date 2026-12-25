@@ -1,6 +1,6 @@
 //! Integration tests for pacman-alternatives.
 
-use pacman_alternatives_lib::{Component, ComponentLifecycle};
+use sigmaos_pacman_alternatives_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {

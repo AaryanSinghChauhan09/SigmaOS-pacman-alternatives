@@ -1,17 +1,17 @@
 [component]
-name = "pacman-alternatives"
+name = "SigmaOS-pacman-alternatives"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS pacman-alternatives component"
+description = "update-alternatives model: link groups, priority-based selection, auto/manual mode"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["alternatives-db", "link-group", "priority-selection"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "16 tests green; CLI e2e verified (install/remove/auto/manual/show/list, slave links, JSON persistence)"
+next_milestone = "symlink application mode, update-alternatives(1) CLI parity, dpkg alternatives text format"
