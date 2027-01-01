@@ -23,3 +23,16 @@ Single mechanism-only module over the fleet `ComponentLifecycle` scaffold; pure 
 ## 4. Honest limits & scope split
 
 Decision model only — no symlink creation. Fills the update-alternatives gap left by `SigmaOS-pacman`/`dpkg`/`apt` published components.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** symlink application mode, update-alternatives(1) CLI parity, dpkg alternatives text format
+- **Test evidence:** 16 tests green; CLI e2e verified (install/remove/auto/manual/show/list, slave links, JSON persistence)
+- Declared next milestone: symlink application mode, update-alternatives(1) CLI parity, dpkg alternatives text format
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
