@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! pacman-alternatives — update-alternatives model CLI.
 //!
 //! Commands (state persisted to --state FILE, default
