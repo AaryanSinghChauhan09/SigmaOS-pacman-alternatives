@@ -1,0 +1,1 @@
+**SigmaOS-pacman-alternatives** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
