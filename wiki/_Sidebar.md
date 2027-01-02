@@ -1,6 +1,7 @@
 ## SigmaOS-pacman-alternatives
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-pacman-alternatives — Development Plan
 - [PACMAN-ALTERNATIVES_Wiki](PACMAN-ALTERNATIVES_Wiki.md) — SigmaOS-pacman-alternatives Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-pacman-alternatives — Regression Matrix
 - [SIGMAOS-PACMAN-ALTERNATIVES_Wiki](SIGMAOS-PACMAN-ALTERNATIVES_Wiki.md) — SigmaOS-SigmaOS-pacman-alternatives Component Wiki
